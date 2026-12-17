@@ -1,104 +1,88 @@
-# READ.ME
-👋 Hi, I'm Avinash!
 
-<div align="center">🚀 AVINASH
+<!-- HEADER -->
+<div align="center">
 
-Aspiring AI / ML Engineer
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,100:7B2FF7&height=200&section=header&text=AVINASH&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Aspiring%20AI%20%2F%20ML%20Engineer&descAlignY=55&descSize=20" width="100%"/>
 
-Turning curiosity into code and ideas into intelligent applications.
+# 👋 Hi, I'm Avinash!
 
-""LinkedIn" (https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)" (https://www.linkedin.com/in/konka-avinash-130a05396/)
-""Gmail" (https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail)" (mailto:konkaavinash22@gmail.com)
-""GitHub" (https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)" (https://github.com/Avinash697421)
+### 🚀 Aspiring AI / ML Engineer
 
-</div>---
+**Building intelligent applications and solving real-world problems with Python, Machine Learning and AI.**
 
-👨‍💻 About Me
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/konka-avinash-130a05396/)
+[![Gmail](https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:konkaavinash22@gmail.com)
+[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Avinash697421)
 
-- 🚀 Aspiring AI / ML Engineer passionate about Artificial Intelligence.
-- 🐍 Currently learning Python and improving my programming skills.
-- 🤖 Exploring Artificial Intelligence and Machine Learning.
-- 🧠 Interested in building intelligent applications and solving real-world problems.
-- ⚙️ Exploring Backend Development and Automation.
-- 📚 Learning new technologies through hands-on practice and projects.
-- 💡 Believe in continuous learning, consistency and innovation.
-- 🤝 Open to connecting with developers and learning opportunities.
+</div>
 
 ---
 
-🛠️ Technical Skills
+## 👋 About Me
 
-💻 Programming Languages
-
-- Python (Beginner)
-
-🌐 Web Technologies
-
-- HTML
-- CSS
-
-🤖 AI / Machine Learning
-
-- Exploring Artificial Intelligence
-- Learning Machine Learning fundamentals
-
-⚙️ Tools & Technologies
-
-- Git
-- GitHub
-- Visual Studio Code
+- 🚀 Aspiring AI / ML Developer.
+- 🐍 Currently learning Python programming.
+- 🧠 Exploring Artificial Intelligence and Machine Learning.
+- 💻 Interested in Backend Development and Automation.
+- 🌐 Learning HTML and CSS for Web Development.
+- 🎯 Passionate about building intelligent applications.
+- 📚 Always learning new technologies and improving my skills.
 
 ---
 
-🌱 Currently Learning
+## 🛠️ Tech Stack & Skills
 
-- Python Programming
-- Python Problem Solving
-- Data Structures and Algorithms
-- Mathematics for Machine Learning
-- Machine Learning Fundamentals
-- AI-powered Applications
+<p align="left">
+<img src="https://skillicons.dev/icons?i=python,html,css,git,github,vscode" />
+</p>
 
----
-
-🎯 My Goals
-
-- 📌 Build a strong foundation in Python.
-- 📌 Learn Data Science and Machine Learning.
-- 📌 Develop practical AI / ML projects.
-- 📌 Explore Deep Learning and Generative AI.
-- 📌 Become a skilled AI Engineer.
+**Currently Exploring:**
+- Artificial Intelligence (AI)
+- Machine Learning (ML)
+- Backend Development
+- Intelligent Automation
 
 ---
 
-📊 GitHub Statistics
+## 📊 GitHub Statistics
 
-<div align="center">"GitHub Stats" (https://github-readme-stats.vercel.app/api?username=Avinash697421&show_icons=true&theme=tokyonight&hide_border=true)
+<div align="center">
 
-"Top Languages" (https://github-readme-stats.vercel.app/api/top-langs/?username=Avinash697421&layout=compact&theme=tokyonight&hide_border=true)
+<img src="https://github-readme-stats.vercel.app/api?username=Avinash697421&show_icons=true&theme=tokyonight&hide_border=true" width="48%"/>
 
-"GitHub Streak" (https://streak-stats.demolab.com?user=Avinash697421&theme=tokyonight&hide_border=true)
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Avinash697421&layout=compact&theme=tokyonight&hide_border=true" width="48%"/>
 
-</div>---
+<img src="https://streak-stats.demolab.com?user=Avinash697421&theme=tokyonight&hide_border=true" width="70%"/>
 
-🏆 GitHub Trophies
-
-<div align="center">"Trophies" (https://github-profile-trophy.vercel.app/?username=Avinash697421&theme=tokyonight&no-frame=true&row=1)
-
-</div>---
-
-🤝 Connect With Me
-
-<div align="center">📧 Email: konkaavinash22@gmail.com
-
-💼 LinkedIn: "Connect with me" (https://www.linkedin.com/in/konka-avinash-130a05396/)
-
-🐙 GitHub: "Avinash697421" (https://github.com/Avinash697421)
+</div>
 
 ---
 
-💬 "Every expert was once a beginner."
+## 🎯 Current Goals
 
-⭐ Thanks for visiting my profile! Let's learn, build and grow together.
+- [ ] Master Python Programming.
+- [ ] Learn Machine Learning fundamentals.
+- [ ] Explore Artificial Intelligence.
+- [ ] Build real-world projects.
+- [ ] Improve Backend Development skills.
+- [ ] Contribute to Open Source projects.
+
+---
+
+## 🌱 My Developer Journey
+
+**"Turning curiosity into code and ideas into intelligent applications."**
+
+I'm at the beginning of my development journey, continuously learning, experimenting and building projects to become a skilled AI / ML Engineer.
+
+---
+
+<div align="center">
+
+### 💫 Thanks for Visiting My Profile!
+
+**Let's Learn, Build & Grow Together! 🚀**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,100:7B2FF7&height=100&section=footer" width="100%"/>
 
 </div>
